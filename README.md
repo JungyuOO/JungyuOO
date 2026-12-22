@@ -27,6 +27,12 @@
 | 2025.07~2025.08 (2 months) | [ETRI](https://www.etri.re.kr/) | Research Trainee |
 
 
+## 📜 Certifications
+
+| Certification | Issuer | Issued | Expires |
+|---------------|--------|--------|---------|
+| [Red Hat Certified System Administrator in OpenShift (EX280)](https://www.credly.com/badges/1fc2e8eb-80c0-4334-afe3-c9e30c899467/linked_in_profile) | Red Hat | 2026.12 | 2029.12 |
+
 
 ## 🏆 Awards
 
@@ -35,6 +41,7 @@
 | 2026 | Excellence Award — SK Networks Family AI Camp 18th | AI Agent-Based Live Coding Mock Interview Service |
 | 2025 | Excellence Award — DSC Shared University Capstone Design | Automatic Translation System for Overseas Road Traffic Signs |
 | 2024 | Encouragement Award — RIS-SW/AI Big Data & AI Hackathon | AI-Powered Hair Loss & Skin Diagnosis System |
+
 
 
 ## 📈 Contribution Graph
