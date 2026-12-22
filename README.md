@@ -46,7 +46,6 @@
 
 ## 📈 Contribution Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JungyuOO&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <div align="center">
   <img src="https://github.com/JungyuOO/JungyuOO/blob/output/github-snake-dark.svg">
